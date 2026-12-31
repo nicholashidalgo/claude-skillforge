@@ -75,4 +75,4 @@ The goal is to preserve context integrity before the session becomes noisy or us
 
 ChatGPT does not expose exact conversation metadata (token count, message count, context window utilization) to the model. This pattern relies on the model self-estimating from visible signals. The estimation is good enough for practical use but is not measurement.
 
-For exact, tool-enforced thresholds, the Claude Skill version is more precise: https://github.com/nicholasjh-work/claude-skillforge
+For exact, tool-enforced thresholds, the Claude Skill version is more precise: https://github.com/nicholashidalgo/claude-skillforge

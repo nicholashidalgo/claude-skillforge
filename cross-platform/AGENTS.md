@@ -81,7 +81,7 @@ Codex sessions on real repo work accumulate context fast. Without active hygiene
 
 This file applies the same context-integrity discipline used in the Claude Token Watchdog skill, adapted to the AGENTS.md convention Codex uses for repo-level instructions.
 
-For the Claude Skill version (which has tool-enforced thresholds rather than self-estimated ones), see https://github.com/nicholasjh-work/claude-skillforge
+For the Claude Skill version (which has tool-enforced thresholds rather than self-estimated ones), see https://github.com/nicholashidalgo/claude-skillforge
 
 ---
 

@@ -8,10 +8,10 @@
 <p align="center"><b>Production-ready Claude Skills you can install and use. Not a list. A library.</b></p>
 
 <p align="center">
-  <a href="https://github.com/nicholasjh-work/claude-skillforge/actions/workflows/ci.yml"><img src="https://github.com/nicholasjh-work/claude-skillforge/actions/workflows/ci.yml/badge.svg" alt="CI"></a>
-  <a href="https://github.com/nicholasjh-work/claude-skillforge/actions/workflows/skill-lint.yml"><img src="https://github.com/nicholasjh-work/claude-skillforge/actions/workflows/skill-lint.yml/badge.svg" alt="Skill Lint"></a>
-  <a href="https://github.com/nicholasjh-work/claude-skillforge/blob/main/LICENSE"><img src="https://img.shields.io/badge/License-MIT-blue?style=for-the-badge" alt="License"></a>
-  <a href="https://github.com/nicholasjh-work/claude-skillforge/stargazers"><img src="https://img.shields.io/github/stars/nicholasjh-work/claude-skillforge?style=for-the-badge" alt="Stars"></a>
+  <a href="https://github.com/nicholashidalgo/claude-skillforge/actions/workflows/ci.yml"><img src="https://github.com/nicholashidalgo/claude-skillforge/actions/workflows/ci.yml/badge.svg" alt="CI"></a>
+  <a href="https://github.com/nicholashidalgo/claude-skillforge/actions/workflows/skill-lint.yml"><img src="https://github.com/nicholashidalgo/claude-skillforge/actions/workflows/skill-lint.yml/badge.svg" alt="Skill Lint"></a>
+  <a href="https://github.com/nicholashidalgo/claude-skillforge/blob/main/LICENSE"><img src="https://img.shields.io/badge/License-MIT-blue?style=for-the-badge" alt="License"></a>
+  <a href="https://github.com/nicholashidalgo/claude-skillforge/stargazers"><img src="https://img.shields.io/github/stars/nicholashidalgo/claude-skillforge?style=for-the-badge" alt="Stars"></a>
 </p>
 
 ---
@@ -40,7 +40,7 @@ Skills use progressive disclosure: Claude scans metadata first (~100 tokens), lo
 
 **Claude Code (CLI)**
 ```bash
-git clone https://github.com/nicholasjh-work/claude-skillforge.git
+git clone https://github.com/nicholashidalgo/claude-skillforge.git
 # Copy desired skill folders into your project's .claude/skills/ directory
 ```
 
