@@ -5,7 +5,7 @@
 </picture>
 
 <h1 align="center">Claude Skillforge</h1>
-<p align="center"><b>Production-ready Claude Skills you can install and use. Not a list. A library.</b></p>
+<p align="center"><b>Claude Skills you can install and use. Not a list. A library.</b></p>
 
 <p align="center">
   <a href="https://github.com/nicholashidalgo/claude-skillforge/actions/workflows/ci.yml"><img src="https://github.com/nicholashidalgo/claude-skillforge/actions/workflows/ci.yml/badge.svg" alt="CI"></a>
@@ -18,7 +18,7 @@
 
 ### What is this?
 
-Claude Skillforge is a multi-category library of production-ready Claude Skills. It is not a writing-skills repo. It spans foundational operating standards, data engineering, professional writing, and career tools - every skill battle-tested in real workflows, not written as a demo.
+Claude Skillforge is a multi-category library of Claude Skills. It is not a writing-skills repo. It spans foundational operating standards, data engineering, professional writing, and career tools.
 
 Skills are instruction files that teach Claude how to perform specific tasks in a repeatable, high-quality way. They load on demand and cost roughly 100 tokens until activated.
 
